@@ -8,7 +8,7 @@ The Python3 Library PyQt5 will be very useful in our code as it is a comprehensi
 It is implemented as more than 35 extension modules and enables Python to be used as an alternative application development language to C++ on all supported platforms including iOS and Android.
 
 ### Project Snapshots
-[Snapshot 1](https://github.com/comp195/senior-project-spring-2022-adk-investment-terminal)
+[Snapshot 1 (6th February to 27th February)](https://github.com/comp195/senior-project-spring-2022-adk-investment-terminal/wiki/Project-Snapshot-1)
 
 ### Contributors
 * [Antonio Barrios](https://www.linkedin.com/in/abarrioscomputersci/) - a_barrios5@u.pacific.edu
