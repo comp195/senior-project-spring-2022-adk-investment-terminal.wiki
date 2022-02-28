@@ -17,7 +17,7 @@
 * #### Design UI
     * Python Qt Library Linking with Scrapper.py
 * #### Design Web Application
-    * Add Menu 
+    * Add Home, Menu, Exit pages
     * User can differentiate results based on news
     * Save user data for tickers and put it in a graph reading from database when specified
 
