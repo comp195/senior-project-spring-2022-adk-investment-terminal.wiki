@@ -27,5 +27,5 @@
     * Implementing MatPlot and Pendulum libraries
     * Deploying the web application on a platform if needed
 
-### Blockers 
+## Blockers 
 * None as of now
