@@ -1,5 +1,3 @@
-# ADK Investment Terminal 
-
 ## Project Description
 
 We are using Yahoo Finance to scrap our data for the stock terminal to provide us with the latest financial news, data and commentary including stock quotes, press releases, financial reports, and original content. 
