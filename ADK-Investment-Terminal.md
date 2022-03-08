@@ -1,4 +1,4 @@
-## Project Description
+### Project Description
 
 We are using Yahoo Finance to scrap our data for the stock terminal to provide us with the latest financial news, data and commentary including stock quotes, press releases, financial reports, and original content. 
 In addition to posting partner content from other web sites, it posts original stories by its team of staff journalists.
