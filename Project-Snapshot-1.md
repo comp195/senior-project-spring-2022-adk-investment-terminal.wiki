@@ -8,22 +8,16 @@
 
 ## Activities Behind Schedule
 - [ ] Design GUI 
-- [ ] Link GUI to Scrapper
 - [ ] Design News Article Scrapper
 
 ## Tasks to be completed for next snapshot
 * #### Design UI and News Article Scrapper
     * Python Qt Library Linking with Scrapper.py
-* #### Design Web Application
-    * Add Home, Menu, Exit pages
-    * User can differentiate results based on news
-    * Save user data for tickers and put it in a graph reading from database when specified
 
 ## Challenges and Concerns 
 * #### Web Application Follow Up
     * Algorithm to differentiate the results in sentiment analyzer
-    * Implementing MatPlot and Pendulum libraries
-    * Deploying the web application on a platform if needed
+    * Adding Heat-map
 
 ## Blockers 
 * None as of now
