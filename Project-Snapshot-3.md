@@ -1,28 +1,23 @@
 ## Completed Activities
 - [x] Added Snapshot-3 Wiki Page [(Link)]()
 - [x] GANTT Chart [(Link)]()
-- [x] Designed Basic GUI Layout[(Link)]()
-- [x] Included a Ticker Entry System
+- [x] Fixed Buttons
 - [x] Added Responsive buttons on the GUI
-- [x] Designed News Article Scrapper
-- [x] Designed YahooFinance Scrapper
-- [x] Designed Data Visualization Tools 
+- [x] Designed News Article Scrapper and Yahoo Finance Scrapper
+- [x] Designed Data Visualization Tools using Matplotlib 
+- [x] Added a PieChart for Sentiment Analysis
+- [x] Added a bar graph showing the Stock Prices over time
 
 ## Activities Behind Schedule
-- [ ] Link GUI Button to Scrappers
-- [ ] Enhance UI 
+* None as of now.
 
 ## Tasks to be completed for next snapshot
-* #### Design an algorithm to filter out results for the summary page
-* #### Design GUI
-    * Home, Menu, Exit pages should work depending on User Input
-    * User can filter results
-    * Save user data for tickers and put it in a graph reading from database when specified
+* #### Clean the Code
+* #### Upgrade/Enhance GUI 
+
 
 ## Challenges and Concerns 
-* #### Web Application Follow Up
-    * Sentiment Analyzer needs to Filter results
-    * Adding MatPlot 
+* None as of now.
 
 ## Blockers 
-* None as of now
+* None as of now.
