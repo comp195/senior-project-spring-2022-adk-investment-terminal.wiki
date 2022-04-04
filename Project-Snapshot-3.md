@@ -4,7 +4,7 @@
 - [x] Fixed GUI Buttons
 - [x] Designed Data Visualization Tools like Trading Volume graph showing the Stock Prices over time using Matplotlib 
 - [x] Added a PieChart for Sentiment Analysis which filters out all sentiments that were scrapped. 
-
+- [x] Live demo of the working code given to professor during last week's standup.
 
 ## Activities Behind Schedule
 - [x] Testing Code with different situations
