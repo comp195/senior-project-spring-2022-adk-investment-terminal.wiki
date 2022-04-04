@@ -1,5 +1,5 @@
 ## Completed Activities
-- [x] Added Snapshot-3 Wiki Page [(Link)](https://github.com/comp195/senior-project-spring-2022-adk-investment-terminal/wiki/Project-Snapshot-3/_edit)
+- [x] Added Snapshot-3 Wiki Page [(Link)](https://github.com/comp195/senior-project-spring-2022-adk-investment-terminal/wiki/Project-Snapshot-3)
 - [x] GANTT Chart [(Link)](https://github.com/comp195/senior-project-spring-2022-adk-investment-terminal/blob/master/Design%20Documents/Snapshot-3/ADK%20Gantt%20Chart%20PDF%20(Snapshot-3).pdf)
 - [x] Fixed GUI Buttons
 - [x] Designed Data Visualization Tools like Trading Volume graph showing the Stock Prices over time using Matplotlib 
