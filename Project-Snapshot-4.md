@@ -1,7 +1,7 @@
 ## Completed Activities
-- [x] Added Snapshot-3 Wiki Page [(Link)](https://github.com/comp195/senior-project-spring-2022-adk-investment-terminal/wiki/Project-Snapshot-4)
-- [x] GANTT Chart [(Link)]()
-- [x] Work on Heat Map for stocks
+- [x] Added Snapshot-4 Wiki Page [(Link)](https://github.com/comp195/senior-project-spring-2022-adk-investment-terminal/wiki/Project-Snapshot-4)
+- [x] Latest GANTT Chart [(Link)]()
+- [x] Work on Heat Maps
 - [x] Designed a Poster for our Senior Project Presentation 
 - [x] Testing Code with different situations
 
