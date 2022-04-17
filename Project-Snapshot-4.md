@@ -10,7 +10,7 @@
 - [x] Fixing the Heat Map Display 
 
 
-## Tasks to be completed for next snapshot
+## Tasks to be completed before Final Presentation
 * #### Comment the code
 * #### Testing code by developing both positive and negative test cases. 
 * #### Enhance GUI 
