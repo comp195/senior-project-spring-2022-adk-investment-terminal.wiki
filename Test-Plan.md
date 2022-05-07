@@ -1,8 +1,7 @@
 ## Our Evaluation Criteria/Test Plan
-- [x] 
-- [x] 
-- [x]
-- [x] 
-- [x] Testing Code with different situations
+- [x] 1st TestCase
+- [x] 2nd TestCase
+- [x] 3rd TestCase
+- [x] 4th TestCase
 
 
